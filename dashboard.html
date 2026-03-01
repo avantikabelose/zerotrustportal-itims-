@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f5f7fa;
+        }
+
+        .navbar {
+            background: #4CAF50;
+            padding: 15px;
+            color: white;
+            font-size: 18px;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        a {
+            text-decoration: none;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    Welcome {{ username }} | <a href="/logout" style="color:white;">Logout</a>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h2>User Dashboard</h2>
+        <p>Access granted under Zero Trust Policy.</p>
+    </div>
+
+    <div class="card">
+        <h3>Security Status</h3>
+        <p>Your session is secure and verified.</p>
+    </div>
+</div>
+
+</body>
+</html>
